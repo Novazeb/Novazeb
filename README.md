@@ -31,7 +31,8 @@ Pengembang Web & IT Specialist yang fokus merancang sistem informasi berbasis we
 
 - **Fokus** - Full-Stack Development, System Architecture, IT Infrastructure
 - **Pendidikan** - S.Kom, Sistem Komputer
-- **Portofolio lain** - [v2](https://portofolionova.netlify.app/) · [v3](https://portov3-seven.vercel.app/)
+- **Portofolio Utama:** - [Portofolio Web Developer & Software Engineer](https://novazebua.vercel.app/)
+- **Arsip Portofolio:** - [Portofolio v2](https://portofolionova.netlify.app/) & [Portofolio v3](https://portov3-seven.vercel.app/)
 
 <br>
 
