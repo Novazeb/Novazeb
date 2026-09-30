@@ -4,7 +4,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=06B6D4&center=true&vCenter=true&width=650&height=55&lines=Nova+Berkat+Syukur+Zebua;Full-Stack+Web+Developer;IT+Specialist+%26+Systems+Engineer" alt="Typing Banner" />
 </a>
 
-<p><b>Menjembatani sistem informasi web dan aplikasi modern dengan infrastruktur IT yang handal dan terukur.</b></p>
+<p><b>Menjembatani sistem informasi web aplikasi modern dengan infrastruktur IT yang handal dan terukur.</b></p>
 
 <p>
   <a href="https://novazebua.vercel.app/" target="_blank">
