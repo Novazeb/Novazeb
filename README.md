@@ -43,7 +43,7 @@ Pengembang Web & IT Specialist yang fokus merancang sistem informasi berbasis we
 <br>
 <p align="center"> <img src="https://skillicons.dev/icons?i=laravel,golang,fastapi,nodejs,rust" alt="Tech Stack" /></p>
 
-<p align="center"> <img src="https://skillicons.dev/icons?i=expressjs,supabase,dart,java" alt="Tech Stack" /></p>
+<p align="center"> <img src="https://skillicons.dev/icons?i=expressjs,supabase,dart,java,c++" alt="Tech Stack" /></p>
 <h4 align="center">RDBMS</h4>
 <p align="center"> <img src="https://skillicons.dev/icons?i=mysql,postgres,prisma" alt="Tech Stack" /> </p>
 
