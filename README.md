@@ -38,9 +38,9 @@ Pengembang Web & IT Specialist yang fokus merancang sistem informasi berbasis we
 
 ## Tech Stack
 <h4 align="center">Front-end</h4>
-<p align="center"> <img src="https://skillicons.dev/icons?i=nextjs,react,vue,tailwind" alt="Tech Stack" /></p>
+<p align="center"> <img src="https://skillicons.dev/icons?i=nextjs,react,vue,tailwind,svelte" alt="Tech Stack" /></p>
 <h4 align="center">Back-end</h4>
-<p align="center"> <img src="https://skillicons.dev/icons?i=laravel,golang,fastapi,nodejs" alt="Tech Stack" /></p>
+<p align="center"> <img src="https://skillicons.dev/icons?i=laravel,golang,fastapi,nodejs,ruby,rust,expressjs,supabase,dart,java" alt="Tech Stack" /></p>
 <h4 align="center">RDBMS</h4>
 <p align="center"> <img src="https://skillicons.dev/icons?i=mysql,postgres,prisma" alt="Tech Stack" /> </p>
 
